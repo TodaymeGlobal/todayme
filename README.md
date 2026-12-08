@@ -2,28 +2,18 @@
 
 Keep a little of today. Find it again on your map.
 
-TodayME brings notes, photos, places, and personal plans together. Start with a memory, explore a place story, or prepare your next walk.
+TodayME brings personal notes, photos, places, and plans together. Start with a memory, explore a place story, or prepare a walk.
 
-[Explore TodayME](https://todayme.io/) · [Try the free public test](https://seasonal-check.todayme-pwa-migration.pages.dev/app/) · [한국어 사용 안내](docs/getting-started.ko.md)
+[Visit TodayME](https://todayme.io/) · [Open the free public test](https://seasonal-check.todayme-pwa-migration.pages.dev/app/) · [Getting started](docs/getting-started.md)
 
 ## Start here
 
-- **Write a note** — save a sample memory with a photo and an optional place.
-- **Explore stories** — read a place story, check its source, and add it to a personal trip.
-- **Plan a meetup** — keep a goal, a checklist, and your own linked records together.
+- **Save a note** with a photo and an optional place.
+- **Explore a place story**, read its source, and save places to a personal plan.
+- **Prepare a meetup** with a goal, checklist, and records you choose.
 
-The public test is a work in progress. Use sample content while trying it. Keep the same test link and browser to return to your records; device storage and a password-protected backup need to be set up separately.
+The public test is a work in progress. Use sample content. Test records stay with the same browser unless you make and keep a separate backup.
 
-English, 한국어, 日本語, and 简体中文 are available for the test's interface. Your own writing and source quotations keep their original wording.
+This repository contains project guides only. It does not include application source code or downloadable asset packs.
 
-## Read more
-
-| Guide | What you will find |
-| --- | --- |
-| [Getting started · 한국어](docs/getting-started.ko.md) | Notes, walks, stories, personal plans, and keeping a copy |
-| [Updates](CHANGELOG.md) | Published changes, short review results, and work in progress |
-| [Our direction](docs/vision.md) | Everyday memories and a brief Web3 vision |
-| [Experience and credits](docs/experience-and-credits.md) | UI choices, a small technology overview, and references |
-| [Feedback](docs/feedback.md) | How to describe a problem without sharing personal records |
-
-This repository contains project information and guides. Application source and downloadable asset packs are not included.
+See [Updates](CHANGELOG.md) for the public test notes.

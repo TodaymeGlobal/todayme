@@ -1,11 +1,8 @@
-# Documentation-only allowlist. Does not remove files already tracked by Git.
+# Documentation-only allowlist. This does not remove files already tracked by Git.
 /*
 !/.gitignore
 !/README.md
 !/CHANGELOG.md
 !/docs/
 /docs/*
-!/docs/getting-started.ko.md
-!/docs/vision.md
-!/docs/experience-and-credits.md
-!/docs/feedback.md
+!/docs/getting-started.md
