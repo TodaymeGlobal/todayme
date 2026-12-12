@@ -11,3 +11,7 @@ The recorded checks covered selected desktop-browser flows for returning to reco
 Phone installation, continuous background location, shared-crew operation, and long-session battery or heat behavior were not verified in that review. Personal meetup preparation was separate from a shared crew.
 
 This is a brief public record, not a complete history. Future entries will be added when a user-visible change is confirmed in a public release.
+
+## Account setup · 2026-12-12
+
+The account page presents Google and wallet sign-in options for profile setup. This note records the visible choices; completing sign-in was not part of this check.
